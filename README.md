@@ -1,4 +1,4 @@
-![Khalid Salih — Digital Entrepreneur · Domainer · Developer](assets/header.svg)
+![Khalid Salih — Digital Entrepreneur · Domainer · Developer](assets/banner.png)
 
 I build digital brands, invest in premium domains, and create modern web experiences that make an impact.
 
