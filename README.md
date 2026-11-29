@@ -1,41 +1,66 @@
-![Khalid Salih — Digital Entrepreneur · Domainer · Developer](assets/banner.png)
+![Khalid Salih — Digital Entrepreneur · Domainer · Developer](assets/profile-banner.svg)
 
-I build digital brands, invest in premium domains, and create modern web experiences that make an impact.
-
-🌐 **Official site:** [mrsalih.com](https://www.mrsalih.com/) &nbsp;·&nbsp; 📍 Morocco — building for Morocco and beyond
+I build digital products and operate them in the real world — domain platforms, content publications, and e-commerce stores — using modern tools and AI-assisted workflows to move from idea to shipped product fast.
 
 ---
 
-### Now
+### What I do
 
-- Running a daily SEO + content program across two WordPress publications — 20 posts/day on the drone site, 10/day on the recipes site
-- Morocco COD e-commerce — stores, order systems, and checkout flows built for how Moroccan shoppers actually buy
-- Shipping real products: web apps, WordPress plugins, Android apps, and single-file tools
-
-### Selected work
-
-| Project | What it is |
+| Focus | What it means in practice |
 |---|---|
-| [mrsalih.com](https://www.mrsalih.com/) | Official site — digital entrepreneur, domainer, developer |
-| [domainer24.com](https://domainer24.com) | Domain tools & SEO — Next.js |
-| [nationaldronecentre.com](https://nationaldronecentre.com) | Drone blog — 340+ posts, daily news + evergreen SEO |
-| [twicetasty.com](https://twicetasty.com) | Recipes blog — 380+ posts, leftovers into gourmet meals |
-| [iotatech.xyz](https://iotatech.xyz) | Morocco COD store — WooCommerce, Arabic RTL |
-| [marokomarket.com](https://marokomarket.com) | Morocco COD store — Arabic RTL, cash on delivery |
-| [Speedaf Waybill Studio](https://github.com/SALIH-KHALID/speedaf-waybill-studio) | Single-file waybill / label tool |
-| [Neon Rush 3D](https://github.com/SALIH-KHALID/neon-rush-3d) | Browser game — HTML + Three.js |
+| **AI-powered product development** | Building web apps and tools with AI-assisted workflows — prototype, iterate, ship |
+| **Web applications** | Single-file tools, dashboards, and platforms that solve one job well |
+| **SEO & content systems** | Daily publishing programs, technical SEO, and search-driven growth for WordPress sites |
+| **Domains & digital assets** | Researching, building on, and operating domain names as long-term digital assets |
+| **E-commerce (COD)** | Stores built for the Moroccan market — Arabic RTL, cash on delivery, order systems |
 
-### Stack
+### Tech stack
 
-[![My Skills](https://skillicons.dev/icons?i=ts,js,nextjs,html,css,python,php,wordpress,kotlin,androidstudio,git,github&theme=dark)](https://skillicons.dev)
+**Languages**
+[![Languages](https://skillicons.dev/icons?i=ts,js,python,php,html,css,md&theme=dark)](https://skillicons.dev)
 
-### Stats
+**Frontend & platforms**
+[![Frontend](https://skillicons.dev/icons?i=nextjs,wordpress,threejs&theme=dark)](https://skillicons.dev)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=SALIH-KHALID&show_icons=true&hide_border=true&count_private=true&cache_seconds=1800&bg_color=0b0b0d&title_color=c8a24a&text_color=f4f1ea&icon_color=c8a24a)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SALIH-KHALID&layout=compact&hide_border=true&cache_seconds=1800&bg_color=0b0b0d&title_color=c8a24a&text_color=f4f1ea)
+**Tools & infrastructure**
+[![Tools](https://skillicons.dev/icons?i=git,github&theme=dark)](https://skillicons.dev)
 
-> Most of my recent work lives in private repos — stats above include private contributions.
+Languages and platforms above reflect what my repositories and live projects actually use: TypeScript, JavaScript, Python, PHP, HTML/CSS, Next.js, WordPress, WooCommerce, and Three.js — hosted on Hostinger, versioned with Git and GitHub.
 
----
+![Divider](assets/divider.svg)
 
-*Let's build something amazing together — [mrsalih.com](https://www.mrsalih.com/)*
+### Featured projects
+
+**[domainer24.com](https://domainer24.com)** — Domain tools & SEO platform
+Domain data, market data, and tools for domain investors. Built with Next.js and TypeScript.
+
+**[nationaldronecentre.com](https://nationaldronecentre.com)** — Drone publication
+A WordPress publication with 340+ posts: daily drone news plus evergreen guides, run as a technical SEO program with structured data and Google Discover optimization.
+
+**[twicetasty.com](https://twicetasty.com)** — Recipes publication
+Leftovers into gourmet meals. 380+ posts with recipe schema, run as a daily publishing program built for search.
+
+**[iotatech.xyz](https://iotatech.xyz)** — Morocco COD store
+WooCommerce store in Arabic RTL with a custom order-confirmation and guest-capture system built for the team that runs it.
+
+**[marokomarket.com](https://marokomarket.com)** — Morocco COD store
+Arabic RTL cash-on-delivery store with per-product order forms, built for how Moroccan shoppers actually buy.
+
+**Speedaf Waybill Studio** — Single-file waybill & label tool
+A print-ready waybill tool for Speedaf deliveries. No server, no install — built for a real shipping desk. *(Code in a private repo.)*
+
+More on the official site: **[mrsalih.com](https://www.mrsalih.com/)**
+
+![Divider](assets/divider.svg)
+
+### GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=SALIH-KHALID&show_icons=true&hide_border=true&count_private=true&cache_seconds=1800&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=39c5cf)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SALIH-KHALID&layout=compact&hide_border=true&cache_seconds=1800&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
+
+Most of my recent work lives in private repos — stats above include private contributions.
+
+### Connect
+
+- Website — [mrsalih.com](https://www.mrsalih.com/)
+- GitHub — [@SALIH-KHALID](https://github.com/SALIH-KHALID)

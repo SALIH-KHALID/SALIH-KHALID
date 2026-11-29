@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#58a6ff" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="0.5" stop-color="#39c5cf"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="#0d1117"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <!-- circuit nodes -->
+  <g stroke="#39c5cf" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M 980 60 L 1080 60 L 1120 100 L 1200 100"/>
+    <path d="M 980 260 L 1060 260 L 1100 220 L 1180 220"/>
+    <path d="M 1020 160 L 1140 160"/>
+  </g>
+  <g fill="#39c5cf">
+    <circle cx="980" cy="60" r="4"/>
+    <circle cx="1200" cy="100" r="4"/>
+    <circle cx="980" cy="260" r="4"/>
+    <circle cx="1180" cy="220" r="4"/>
+    <circle cx="1020" cy="160" r="4"/>
+    <circle cx="1140" cy="160" r="4"/>
+  </g>
+  <g fill="#58a6ff" fill-opacity="0.5">
+    <circle cx="1120" cy="100" r="3"/>
+    <circle cx="1100" cy="220" r="3"/>
+  </g>
+  <!-- identity -->
+  <rect x="64" y="52" width="44" height="5" fill="#39c5cf"/>
+  <text x="64" y="104" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" letter-spacing="5" fill="#58a6ff">SALIH-KHALID</text>
+  <text x="62" y="182" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="68" font-weight="600" letter-spacing="-1" fill="#f0f6fc">Khalid Salih</text>
+  <text x="64" y="228" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" fill="#8b949e">Digital Entrepreneur · Domainer · Developer</text>
+  <text x="64" y="268" font-family="'Courier New', monospace" font-size="14" letter-spacing="2" fill="#39c5cf">BUILDING DIGITAL PRODUCTS WITH MODERN AI WORKFLOWS</text>
+  <rect x="0" y="316" width="1280" height="4" fill="url(#edge)"/>
+</svg>
