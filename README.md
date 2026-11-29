@@ -1,23 +1,25 @@
 ![Khalid Salih — Digital Entrepreneur · Domainer · Developer](assets/profile-banner.svg)
 
-I build digital products and operate them in the real world — domain platforms, content publications, and e-commerce stores — using modern tools and AI-assisted workflows to move from idea to shipped product fast.
+I build digital products and operate them in the real world — domain platforms, content publications, and e-commerce stores. Modern tools and AI-assisted workflows take me from idea to shipped product fast, and I keep building on what works.
 
 ---
 
 ### What I do
 
-| Focus | What it means in practice |
-|---|---|
-| **AI-powered product development** | Building web apps and tools with AI-assisted workflows — prototype, iterate, ship |
-| **Web applications** | Single-file tools, dashboards, and platforms that solve one job well |
-| **SEO & content systems** | Daily publishing programs, technical SEO, and search-driven growth for WordPress sites |
-| **Domains & digital assets** | Researching, building on, and operating domain names as long-term digital assets |
-| **E-commerce (COD)** | Stores built for the Moroccan market — Arabic RTL, cash on delivery, order systems |
+**AI-powered product development** — web apps and tools, prototyped and shipped with AI-assisted workflows.
+
+**Web applications** — single-file tools, dashboards, and platforms that solve one job well.
+
+**SEO & content systems** — daily publishing programs, technical SEO, and search-driven growth for WordPress sites.
+
+**Domains & digital assets** — researching, building on, and operating domain names as long-term assets.
+
+**E-commerce (COD)** — stores built for the Moroccan market: Arabic RTL, cash on delivery, order systems.
 
 ### Tech stack
 
 **Languages**
-[![Languages](https://skillicons.dev/icons?i=ts,js,python,php,html,css,md&theme=dark)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=ts,js,python,php,html,css&theme=dark)](https://skillicons.dev)
 
 **Frontend & platforms**
 [![Frontend](https://skillicons.dev/icons?i=nextjs,wordpress,threejs&theme=dark)](https://skillicons.dev)
@@ -25,31 +27,50 @@ I build digital products and operate them in the real world — domain platforms
 **Tools & infrastructure**
 [![Tools](https://skillicons.dev/icons?i=git,github&theme=dark)](https://skillicons.dev)
 
-Languages and platforms above reflect what my repositories and live projects actually use: TypeScript, JavaScript, Python, PHP, HTML/CSS, Next.js, WordPress, WooCommerce, and Three.js — hosted on Hostinger, versioned with Git and GitHub.
+**AI & automation** — AI-assisted development workflows (Muse) for building, SEO, and content operations.
+
+What my repositories and live projects actually use: TypeScript, JavaScript, Python, PHP, HTML/CSS, Next.js, WordPress, WooCommerce, and Three.js — hosted on Hostinger, versioned with Git and GitHub.
 
 ![Divider](assets/divider.svg)
 
 ### Featured projects
 
-**[domainer24.com](https://domainer24.com)** — Domain tools & SEO platform
-Domain data, market data, and tools for domain investors. Built with Next.js and TypeScript.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://domainer24.com"><img src="assets/project-images/domainer24.jpg" alt="Domainer24 — domain appraisal and research tools homepage" width="100%"></a>
+<br><br>
+<strong><a href="https://domainer24.com">Domainer24</a></strong> — Domain tools & SEO platform<br>
+<sub>Domain appraisal, comparable sales, DNS history, and research tools for domain investors.</sub><br>
+<sub><code>Next.js</code> <code>TypeScript</code> &nbsp;·&nbsp; <a href="https://domainer24.com">Live site →</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://nationaldronecentre.com"><img src="assets/project-images/drone.jpg" alt="National Drone Centre — drone reviews, buying guides and FAA rules homepage" width="100%"></a>
+<br><br>
+<strong><a href="https://nationaldronecentre.com">National Drone Centre</a></strong> — Drone publication<br>
+<sub>340+ posts: daily drone news plus evergreen guides, run as a technical SEO program.</sub><br>
+<sub><code>WordPress</code> <code>SEO</code> &nbsp;·&nbsp; <a href="https://nationaldronecentre.com">Live site →</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://twicetasty.com"><img src="assets/project-images/twicetasty.jpg" alt="TwiceTasty — Master the Art of the Remake homepage" width="100%"></a>
+<br><br>
+<strong><a href="https://twicetasty.com">TwiceTasty</a></strong> — Recipes publication<br>
+<sub>Leftovers into gourmet meals. 380+ posts with recipe schema, built for search.</sub><br>
+<sub><code>WordPress</code> <code>Recipes</code> &nbsp;·&nbsp; <a href="https://twicetasty.com">Live site →</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://iotatech.xyz"><img src="assets/project-images/iotatech.jpg" alt="IotaTech — Morocco cash-on-delivery store homepage" width="100%"></a>
+<br><br>
+<strong><a href="https://iotatech.xyz">IotaTech</a></strong> — Morocco COD store<br>
+<sub>WooCommerce store in Arabic RTL, with custom order-confirmation and guest-capture systems.</sub><br>
+<sub><code>WooCommerce</code> <code>COD</code> &nbsp;·&nbsp; <a href="https://iotatech.xyz">Live site →</a></sub>
+</td>
+</tr>
+</table>
 
-**[nationaldronecentre.com](https://nationaldronecentre.com)** — Drone publication
-A WordPress publication with 340+ posts: daily drone news plus evergreen guides, run as a technical SEO program with structured data and Google Discover optimization.
-
-**[twicetasty.com](https://twicetasty.com)** — Recipes publication
-Leftovers into gourmet meals. 380+ posts with recipe schema, run as a daily publishing program built for search.
-
-**[iotatech.xyz](https://iotatech.xyz)** — Morocco COD store
-WooCommerce store in Arabic RTL with a custom order-confirmation and guest-capture system built for the team that runs it.
-
-**[marokomarket.com](https://marokomarket.com)** — Morocco COD store
-Arabic RTL cash-on-delivery store with per-product order forms, built for how Moroccan shoppers actually buy.
-
-**Speedaf Waybill Studio** — Single-file waybill & label tool
-A print-ready waybill tool for Speedaf deliveries. No server, no install — built for a real shipping desk. *(Code in a private repo.)*
-
-More on the official site: **[mrsalih.com](https://www.mrsalih.com/)**
+More: **[MarokoMarket](https://marokomarket.com)** — Morocco COD store, Arabic RTL · **Speedaf Waybill Studio** — single-file waybill & label tool · **Neon Rush 3D** — browser game in HTML + Three.js · All on **[mrsalih.com](https://www.mrsalih.com/)**
 
 ![Divider](assets/divider.svg)
 
