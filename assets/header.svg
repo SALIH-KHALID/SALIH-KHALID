@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#c8a24a" fill-opacity="0.14"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b0b0d"/>
+      <stop offset="1" stop-color="#0b0b0d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" fill="#0b0b0d"/>
+  <rect width="1280" height="360" fill="url(#dots)"/>
+  <rect width="1280" height="360" fill="url(#fade)" opacity="0.35"/>
+  <rect x="0" y="0" width="1280" height="4" fill="#c8a24a"/>
+  <rect x="0" y="356" width="1280" height="4" fill="#c8a24a"/>
+  <text x="72" y="92" font-family="'Courier New', monospace" font-size="17" letter-spacing="6" fill="#c8a24a">MRSALIH.COM</text>
+  <text x="70" y="196" font-family="Georgia, 'Times New Roman', serif" font-size="92" fill="#f4f1ea">Khalid Salih</text>
+  <text x="72" y="248" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic" fill="#a39f94">Digital Entrepreneur · Domainer · Developer</text>
+  <line x1="72" y1="282" x2="240" y2="282" stroke="#c8a24a" stroke-width="2"/>
+  <text x="72" y="322" font-family="'Courier New', monospace" font-size="15" letter-spacing="3" fill="#a39f94">MOROCCO — BUILDING FOR THE WORLD</text>
+  <circle cx="1140" cy="180" r="86" fill="none" stroke="#c8a24a" stroke-width="1.5" stroke-opacity="0.55"/>
+  <circle cx="1140" cy="180" r="70" fill="none" stroke="#c8a24a" stroke-width="1" stroke-opacity="0.25"/>
+  <text x="1140" y="205" font-family="Georgia, 'Times New Roman', serif" font-size="64" text-anchor="middle" fill="#c8a24a">KS</text>
+</svg>
